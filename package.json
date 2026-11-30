@@ -1,0 +1,18 @@
+{
+  "name": "north-xinjiang-map-samples",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A pair of travel-map animation examples built with Remotion.",
+  "scripts": {
+    "studio": "remotion studio src/index.jsx",
+    "demo:d4": "remotion render src/index.jsx north-d4 out/hemu-to-kanas.mp4",
+    "demo:d7": "remotion render src/index.jsx north-d7 out/sayram-to-yining.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.547"
+  },
+  "license": "MIT"
+}
